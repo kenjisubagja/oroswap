@@ -1,4 +1,7 @@
-   "xyk": [
+// disini POOL nya
+
+
+"xyk": [
         {
             "pair_contract_addr": "zig106urykrdqph4lt879pw8gmj4e8euf5tx5fvgyzmz7elekvkh4jfqymfupt",
             "total_share": "0",
